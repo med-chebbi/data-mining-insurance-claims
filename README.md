@@ -86,9 +86,6 @@ Sfax, Tunisia.
 
 
 
-\## References
-
-Project statement available in the `docs/` folder.
 
 
 
